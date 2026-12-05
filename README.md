@@ -121,7 +121,6 @@ Upload logs and crash reports to **[mclo.gs](https://mclo.gs)** and paste the li
 |---|---|---|
 | 🔴 **[PokeGonk](https://modrinth.com/modpack/pokegonkreborn)** | A Cobblemon-inspired pack: catch, battle, explore caves and build your dream home | 1.21.1 |
 | ☣️ **[GonkFi: Pandemic](https://modrinth.com/modpack/gonkfi-pandemic)** | Survive a world full of parasites and aliens, armed with nuclear tech | 1.12.2 |
-| 🌪️ **[Gonk Chaos](https://modrinth.com/modpack/gonkchaos)** | A world on the edge of oblivion, with Ice and Fire creatures and the Wither Storm | 1.20.1 |
 | 🍵 **[Gonk Matcha Flavoured](https://modrinth.com/modpack/gonk-matcha-flavoured)** | A lightweight vanilla+ Fabric pack made for Matcha Flavoured | 26.2 |
 
 ---

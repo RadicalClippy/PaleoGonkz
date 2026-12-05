@@ -88,7 +88,7 @@ Every mod in PaleoGonkz 6 (208 total), generated from the pack itself. Libraries
 | [Friends&Foes (Forge/NeoForge)](https://modrinth.com/mod/friends-and-foes-forge) | `forge-5.0.6+mc1.20.1` | Modrinth |
 | [FTB Essentials](https://www.curseforge.com/minecraft/mc-mods/ftb-essentials) | `2001.2.4` | CurseForge |
 | [FTB Library](https://www.curseforge.com/minecraft/mc-mods/ftb-library) | `2001.2.4` | CurseForge |
-| [FTB Ultimine](https://www.curseforge.com/minecraft/mc-mods/ftb-ultimine) | `2001.1.5` | CurseForge |
+| [FTB Ultimine](https://www.curseforge.com/minecraft/mc-mods/ftb-ultimine-forge) | `2001.1.5` | CurseForge |
 | [Fusion (Connected Textures)](https://modrinth.com/mod/fusion-connected-textures) | `1.3.16-forge-mc1.20.1` | Modrinth |
 | [Fzzy Config](https://modrinth.com/mod/fzzy-config) | `0.7.7+1.20.1+forge` | Modrinth |
 | [Gabou's Libs](https://modrinth.com/mod/gabous-libs) | `Forge-1.9` | Modrinth |

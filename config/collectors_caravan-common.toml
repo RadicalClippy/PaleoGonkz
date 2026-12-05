@@ -1,0 +1,11 @@
+#Generate fossil beds and cave paintings underground (new chunks only, reload the world after changing).
+undergroundDecorations = true
+#Generate all ruins (small, medium, large, desert, savanna) and fossil ponds (new chunks only, reload the world after changing).
+structures = true
+#Let the land mobs of the mod spawn naturally (reload the world after changing).
+landSpawns = true
+#Let the water mobs of the mod spawn naturally (reload the world after changing).
+waterSpawns = true
+#The hostile and fighting mobs of the mod never attack players, not even when hit.
+peacefulMobs = false
+

@@ -1,0 +1,11 @@
+# Never commit game files or per-player data
+*.jar
+*.mrpack
+logs/
+crash-reports/
+saves/
+config/voicechat/username-cache.json
+config/voicechat/player-volumes.properties
+.DS_Store
+Thumbs.db
+__pycache__/

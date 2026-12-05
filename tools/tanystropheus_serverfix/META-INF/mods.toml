@@ -1,0 +1,9 @@
+modLoader="lowcodefml"
+loaderVersion="[1,)"
+license="MIT"
+[[mods]]
+    modId="tanystropheus_serverfix"
+    version="1.0.0"
+    displayName="Tanystropheus Server Fix"
+    description='''Lets Fossils and Archeology Refreshed (tanystropheus) load on a dedicated server. A coremod only: tanystropheus.jar itself is not changed.'''
+    displayTest="IGNORE_ALL_VERSION"

@@ -1,0 +1,8 @@
+{
+  "type": "fossil:culture_vat",
+  "conditions": [
+    {
+      "type": "forge:false"
+    }
+  ]
+}

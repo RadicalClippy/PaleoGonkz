@@ -1,18 +1,19 @@
 # Don't change this! Version used to track needed updates.
-version = 1
+version = 0
 biomeColorRain = true
 
 [biomes]
-mushroomSporeDensity = 0.5
+biomeParticlesRadius = 32
+mushroomSporeDensity = 10
 mushroomSporeBiomes = [
     "minecraft:mushroom_fields"
 ]
-pollenDensity = 0.75
+pollenDensity = 50
 pollenBiomes = [
     "minecraft:flower_forest",
     "minecraft:sunflower_plains"
 ]
-sculkDustDensity = 0.25
+sculkDustDensity = 5
 sculkDustBiomes = [
     "minecraft:deep_dark"
 ]
@@ -84,7 +85,7 @@ defaultDensity = 3
 ignoredSeasons = "DEFAULT"
 fireflyType = "ORIGINAL"
 fireflySoundVolume = 1.0
-onlyAllowInHabitatBiomes = false
+onlyAllowInHabitatBiomes = true
 habitatBiomes = [
     "minecraft:swamp",
     "minecraft:mangrove_swamp"

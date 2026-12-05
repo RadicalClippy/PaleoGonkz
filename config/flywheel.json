@@ -1,0 +1,8 @@
+{
+  "backend": "flywheel:off",
+  "limitUpdates": true,
+  "workerThreads": -1,
+  "flw_backends": {
+    "lightSmoothness": "smooth"
+  }
+}

@@ -51,19 +51,14 @@
     "painting": true,
     "chiseled_bookshelf": true
   },
+  "treechop": {
+    "plugin": true,
+    "show_tree_block_counts": true,
+    "show_num_chops_remaining": true
+  },
   "exposure": {
     "lightroom": true,
     "photograph_frame": true
-  },
-  "mekanism": {
-    "infuse_type": true,
-    "gas": true,
-    "remove_builtin": true,
-    "pigment": true,
-    "fluid": true,
-    "slurry": true,
-    "energy": true,
-    "tooltip_renderer": true
   },
   "supplementaries": {
     "hat_stand": true
@@ -76,11 +71,13 @@
     "registry_name": "OFF",
     "mod_name": true
   },
+  "beautify": {
+    "lamp_jar.glowstone_dust": true,
+    "trellis.pot_plant": true,
+    "hanging_pot.pot_flower": true
+  },
   "waystones": {
     "waystone": true
-  },
-  "gravestone": {
-    "grave": true
   },
   "fossil": {
     "feeder_status": true

@@ -1,6 +1,6 @@
 {
   "configVersion": 1,
-  "maxBirds": 25,
+  "maxBirds": 50,
   "maxMoths": 8,
   "maxSpiders": 16,
   "spawnHatman": true,

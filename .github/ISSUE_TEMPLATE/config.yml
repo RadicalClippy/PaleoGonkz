@@ -1,8 +1,0 @@
-blank_issues_enabled: false
-contact_links:
-  - name: 🦖 Download PaleoGonkz
-    url: https://modrinth.com/modpack/paleogonkz
-    about: Get the pack, and read the setup and performance guide.
-  - name: 📜 Mod List
-    url: https://github.com/RadicalClippy/PaleoGonkz/blob/main/MODLIST.md
-    about: Check whether a mod is already in the pack before suggesting it.

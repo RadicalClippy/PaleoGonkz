@@ -1,8 +1,0 @@
-{
-  "type": "fossil:analyzer",
-  "conditions": [
-    {
-      "type": "forge:false"
-    }
-  ]
-}

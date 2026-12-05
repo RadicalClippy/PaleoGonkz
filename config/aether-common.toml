@@ -1,4 +1,3 @@
-
 [Gameplay]
 	#Use the default Curios menu instead of the Aether's Accessories Menu. WARNING: Do not enable this without emptying your equipped accessories
 	"Use default Curios' menu" = false
@@ -22,4 +21,3 @@
 [Modpack]
 	#Determines whether bosses should display a randomized name above their boss bar
 	"Randomize boss names" = true
-

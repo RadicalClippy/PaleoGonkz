@@ -1,8 +1,8 @@
 {
-  "shaderHash": "3d423d51628a02a50bc49f8a93e2199e80958b28736a0bd9d820001378b119ea",
-  "EPVersion": "1.11.2",
-  "styleReimagined": false,
-  "styleUnbound": false,
-  "firstEPOptionsTimestamp": "2026-12-03T11:10:18.915828600Z",
-  "timesSettingsChanged": 5
+  "shaderHash": "31477e598fd50be6061120963bef9fbdf9780eab8e4006fa8f2fea8bf21006d2",
+  "EPVersion": "1.10.1",
+  "styleReimagined": true,
+  "styleUnbound": true,
+  "firstEPOptionsTimestamp": "2026-09-06T09:27:38.017916700Z",
+  "timesSettingsChanged": 27
 }

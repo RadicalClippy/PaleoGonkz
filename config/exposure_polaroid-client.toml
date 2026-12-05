@@ -1,4 +1,3 @@
-
 [ui]
 	#Details about Camera configuring will be shown in Instant Camera item tooltip.
 	instant_camera_details_tooltip = true
@@ -16,4 +15,3 @@
 	font_main_color = "FF2B2622"
 	#Color in hex format. AARRGGBB.
 	font_secondary_color = "FF7A736C"
-

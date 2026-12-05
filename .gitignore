@@ -4,8 +4,6 @@
 logs/
 crash-reports/
 saves/
+config/resourceful-config-web.json
 config/voicechat/username-cache.json
 config/voicechat/player-volumes.properties
-.DS_Store
-Thumbs.db
-__pycache__/

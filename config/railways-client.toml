@@ -1,4 +1,3 @@
-
 #.
 #Client-only settings - If you're looking for general settings, look inside your worlds serverconfig folder!
 [client]
@@ -69,4 +68,3 @@
 			#.
 			#Spawn steam on an interval
 			spawnSteam = false
-

@@ -95,11 +95,15 @@ Each script in [`tools/`](tools) explains its usage on its first line.
 
 ## 🐛 Found Something That Bites?
 
-PaleoGonkz is in **alpha**, so expect a few escaped specimens. Please open an **[issue](../../issues)** and include:
+PaleoGonkz is in **alpha**, so expect a few escaped specimens. **[Open an issue](../../issues/new/choose)** and pick a form:
 
-- what happened, and what you expected to happen
-- your crash report or `latest.log`, if you have one
-- whether it happened in singleplayer or on a server
+| Form | Use it when |
+|---|---|
+| 🐛 **Bug Report** | Something isn't working the way it should |
+| 💥 **Crash Report** | The game crashed, froze or won't start |
+| 🥚 **Suggestion** | You have an idea, or a mod you'd like added |
+
+Upload logs and crash reports to **[mclo.gs](https://mclo.gs)** and paste the link, so your issue stays readable.
 
 ---
 

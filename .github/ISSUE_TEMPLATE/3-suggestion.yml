@@ -1,0 +1,49 @@
+name: 🥚 Suggestion
+description: Suggest a mod, a change or an idea for the pack.
+title: "[Suggestion] "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        ## 🥚 Got an idea incubating?
+        PaleoGonkz is built around **Fossils and Archeology**, so suggestions that fit the prehistoric, cozy or exploration side of the pack have the best chance.
+
+  - type: dropdown
+    id: type
+    attributes:
+      label: What kind of suggestion?
+      options:
+        - Add a mod
+        - Remove a mod
+        - Change a config or setting
+        - Something else
+    validations:
+      required: true
+
+  - type: textarea
+    id: idea
+    attributes:
+      label: Your idea
+      description: What should change, and why would it make the pack better?
+    validations:
+      required: true
+
+  - type: input
+    id: link
+    attributes:
+      label: Mod link
+      description: If you're suggesting a mod, link its Modrinth or CurseForge page.
+      placeholder: https://modrinth.com/mod/...
+    validations:
+      required: false
+
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Before submitting
+      options:
+        - label: I checked the mod list, and this isn't already in the pack.
+          required: false
+        - label: The mod supports Forge 1.20.1.
+          required: false

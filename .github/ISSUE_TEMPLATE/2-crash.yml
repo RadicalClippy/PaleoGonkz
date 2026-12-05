@@ -1,0 +1,84 @@
+name: 💥 Crash Report
+description: The game crashed, froze, or won't start.
+title: "[Crash] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        ## 💥 Extinction event!
+        Sorry about that. A crash report is the most useful thing you can send.
+        You'll find it in your instance's `crash-reports/` folder, or Crash Assistant will offer to upload it for you.
+
+  - type: dropdown
+    id: when
+    attributes:
+      label: When did it crash?
+      options:
+        - While the game was starting
+        - While loading or creating a world
+        - While playing
+        - While joining a server
+        - Server crashed
+    validations:
+      required: true
+
+  - type: textarea
+    id: doing
+    attributes:
+      label: What were you doing?
+      placeholder: I was crossing into the Aether on my Mythic Mount when...
+    validations:
+      required: true
+
+  - type: textarea
+    id: crash
+    attributes:
+      label: Crash report
+      description: Upload your crash report and `logs/latest.log` to [mclo.gs](https://mclo.gs) and paste the links here. Please don't paste whole logs.
+      placeholder: |
+        Crash report: https://mclo.gs/...
+        latest.log: https://mclo.gs/...
+    validations:
+      required: true
+
+  - type: dropdown
+    id: version
+    attributes:
+      label: PaleoGonkz version
+      options:
+        - PaleoGonkz 6 Alpha 1.0.0
+        - PaleoGonkz 5 (5.2.1)
+        - Other / not sure
+    validations:
+      required: true
+
+  - type: input
+    id: ram
+    attributes:
+      label: RAM allocated
+      placeholder: 8 GB
+    validations:
+      required: true
+
+  - type: dropdown
+    id: visuals
+    attributes:
+      label: Shaders and Distant Horizons
+      options:
+        - Both on
+        - Shaders only
+        - Distant Horizons only
+        - Both off
+    validations:
+      required: false
+
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Before submitting
+      options:
+        - label: I searched the existing issues, and this crash hasn't been reported yet.
+          required: true
+        - label: I installed the CurseForge-only mods that Mod Checker Reworked asked for.
+          required: true

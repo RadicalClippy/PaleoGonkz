@@ -108,6 +108,24 @@ Upload logs and crash reports to **[mclo.gs](https://mclo.gs)** and paste the li
 
 ---
 
+## 🦕 More From Radical Clippy
+
+**Resource packs made for PaleoGonkz** (also available on their own):
+
+- 🐟 **[F&A Aquatic Variants](https://modrinth.com/resourcepack/fa-aquatic-variants):** skin variants for some of Fossils and Archeology's aquatic creatures
+- 🖼️ **[PaleoGonkz Loading Background](https://modrinth.com/resourcepack/pg-loading-background):** a Fossils and Archeology–themed loading screen
+
+**Other modpacks:**
+
+| Modpack | What it's about | Version |
+|---|---|---|
+| 🔴 **[PokeGonk](https://modrinth.com/modpack/pokegonkreborn)** | A Cobblemon-inspired pack: catch, battle, explore caves and build your dream home | 1.21.1 |
+| ☣️ **[GonkFi: Pandemic](https://modrinth.com/modpack/gonkfi-pandemic)** | Survive a world full of parasites and aliens, armed with nuclear tech | 1.12.2 |
+| 🌪️ **[Gonk Chaos](https://modrinth.com/modpack/gonkchaos)** | A world on the edge of oblivion, with Ice and Fire creatures and the Wither Storm | 1.20.1 |
+| 🍵 **[Gonk Matcha Flavoured](https://modrinth.com/modpack/gonk-matcha-flavoured)** | A lightweight vanilla+ Fabric pack made for Matcha Flavoured | 26.2 |
+
+---
+
 ## 🪶 Credits
 
 **PaleoGonkz** is created, curated and maintained by **Radical Clippy / Agent118_USS**.

@@ -38,6 +38,7 @@ This repository is the pack's **field journal**. It holds the configs, the custo
 | [`tools/`](tools) | Scripts that build the fixes and the server files, plus the Fossils and Archeology server fix |
 | [`MODLIST.md`](MODLIST.md) | All 208 mods, with versions and links |
 | [`CHANGELOG.md`](CHANGELOG.md) | What changed, and why |
+| 🌿 [`paleogonkz-5`](https://github.com/RadicalClippy/PaleoGonkz/tree/paleogonkz-5) | The PaleoGonkz 5 (Fabric) branch, preserved for legacy worlds |
 
 > 🚫 **No mod jars live here.** Every mod belongs to its author and is downloaded from Modrinth or CurseForge.
 
@@ -65,7 +66,7 @@ The full list is in **[MODLIST.md](MODLIST.md)**.
 2. Launch it once. **Mod Checker Reworked** will list the handful of mods that are only on CurseForge and link you to each one.
 3. Download them, restart, and go dig something up.
 
-**Coming from PaleoGonkz 5?** PG6 moved from Fabric to Forge, so you'll need a **new world**. Keep PG5 as a separate profile if you're still playing an old one.
+**Coming from PaleoGonkz 5?** PG6 moved from Fabric to Forge, so you'll need a **new world**. Keep PG5 as a separate profile if you're still playing an old one. Its configs and mod list are preserved on the **[`paleogonkz-5`](https://github.com/RadicalClippy/PaleoGonkz/tree/paleogonkz-5)** branch.
 
 ---
 

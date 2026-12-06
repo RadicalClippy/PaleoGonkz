@@ -68,6 +68,8 @@ The full list is in **[MODLIST.md](MODLIST.md)**.
 
 **Coming from PaleoGonkz 5?** PG6 moved from Fabric to Forge, so you'll need a **new world**. Keep PG5 as a separate profile if you're still playing an old one. Its configs and mod list are preserved on the **[`paleogonkz-5`](https://github.com/RadicalClippy/PaleoGonkz/tree/paleogonkz-5)** branch.
 
+> 🚫 **Superflat worlds don't work.** Creating a Superflat world will crash the game, so always use the **Default** world type.
+
 ---
 
 ## 🧬 Lab Notes
